@@ -54,8 +54,6 @@ Even though many learners start with similar clones, this one is **special to me
 
 If you're reading this, thank you for checking out my project! Feedback is always welcome — I’m learning every day.
 
-> _“You have the right to work, but never to the fruit of the work.”_ — **Bhagavad Gita**
-
 ---
 
 ### 📌 Connect with me  
